@@ -1,0 +1,10 @@
+variable=9
+print(type(variable))
+variable=9.
+print(type(variable))
+variable=True
+print(type(variable))
+variable=""
+print(type(variable))
+variable=[]
+print(type(variable))
